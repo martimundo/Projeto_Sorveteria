@@ -14,7 +14,7 @@ export default function Home() {
       </section>
 
       <section className={estilos.sabores}>
-        <div>
+        <div className={estilos.box}>
           <Image src={bannersabores} alt="Banner sabores" />
         </div>
 
