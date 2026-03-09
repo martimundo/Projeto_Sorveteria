@@ -1,0 +1,34 @@
+.topo {
+  position: static;  
+  width: 100%;
+  display:flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #f9db79;
+  padding: 0 20px;
+ 
+}
+.logo {
+  width: 100px;
+  height: 100px;
+}
+.nav {
+  width: 1024px;   
+  display: flex;    
+  justify-content: space-between;
+  align-items: center;
+}
+.nav_itens{
+  display: flex;
+  gap: 40px;
+  justify-content: space-around;
+  align-items: center;
+}
+.link {
+  text-decoration: none;
+  color: #000; 
+}
+.link:hover {
+  color: #c38349; 
+}
+
