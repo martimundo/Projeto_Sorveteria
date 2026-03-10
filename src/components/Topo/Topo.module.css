@@ -1,10 +1,10 @@
 .topo {
-  position: static;  
+  
   width: 100%;
   display:flex;
   justify-content: space-around;
   align-items: center;
-  background-color: #f9db79;
+  background-color: #76363d;
   padding: 0 20px;
  
 }
@@ -26,7 +26,7 @@
 }
 .link {
   text-decoration: none;
-  color: #000; 
+  color: #fff; 
 }
 .link:hover {
   color: #c38349; 

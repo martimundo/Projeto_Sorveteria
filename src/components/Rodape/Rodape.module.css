@@ -1,6 +1,6 @@
 .rodape {
   width: 100%;
-  background-color: #000; 
+  background-color: #fa7367; 
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -15,9 +15,9 @@
 .content_footer {
   width: 1024px;  
   height: 100px;  
-  background-color: #000;
+  background-color: #fa7367;
   padding: 100px 20px;
-  color: white;
+  color: #fff;
   display: flex;  
   justify-content: space-around;
   align-items: center;
