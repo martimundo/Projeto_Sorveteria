@@ -11,9 +11,9 @@ export default function Topo() {
                 </div>
                 <div className={estilos.nav_itens}>
                     <Link href="/" className={estilos.link}>Home</Link>
+                    <Link href="/Sobre" className={estilos.link}>Sobre</Link>
                     <Link href="/Sabores" className={estilos.link}>Sabores</Link>
                     <Link href="/Cardapio" className={estilos.link}>Cardapio</Link>
-                    <Link href="/Sobre" className={estilos.link}>Sobre</Link>
                 </div>
             </nav>
         </header>

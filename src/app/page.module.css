@@ -89,94 +89,17 @@
   animation: zoomIn 1.2s ease forwards;
 }
 
-/*SESSÃO TEMPORADAS*/
-.sobres_temporada {
+
+/*SESSÃO DE LANCHES*/
+.titulo_lanches {
   width: 100%;
-  margin: 50px auto;
+  margin-top: 50px auto;
   text-align:center;
   color:#702442;
   font-size: 32px;
   text-shadow: 3px 5px 2px #fecec6;
+  padding:50px;
 }
-.botao{
-  display: inline-block;
-  padding: 10px 20px;
-  background-color: #0fbf6d;
-  color: #fff;
-  text-decoration: none;
-  border-radius: 4px;
-  transition: background-color 0.3s ease;
-  margin-top: 15px;
-  animation: pulse 1s infinite;
-}
-.botao:hover {
-  background-color: #e67e22;
-}
-
-.card_container {
-  display: flex;
-  width: 100%;
-  flex-wrap: wrap;
-  margin: 50px auto;
-  gap: 20px;
-  justify-content: center;
-  align-items: center;
-}
-
-.card {
-  background: #fff;
-  border-radius: 12px;
-  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
-  padding: 20px;
-  width: 350px;
-  height: auto; /* Altura fixa */
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-  align-items: center;
-  text-align: center;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  cursor: pointer;
-  overflow: hidden;
-
-}
-
-.card img {
-  margin: 0 auto;
-  width: 250px;
-  height: auto;
-  object-fit: contain;
-  border-radius: 100%;
-  margin-bottom: 15px;
-}
-
-.card h2 {
-  font-size: 18px;
-  color: #d35400;
-  margin-bottom: 10px;
-}
-
-.card p {
-  font-size: 14px;
-  padding: 0 10px;
-  color: #555;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  display: -webkit-box;
-  -webkit-line-clamp: 4; /* Limita a 4 linhas */
-  -webkit-box-orient: vertical;   
-  text-align: center;
-}
-
-.card:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.25);
-}
-
-
-
-/*SESSÃO DE LANCHES*/
-
 .banner_lanches{
   width: 100%;  
   padding: 60px 20px;
