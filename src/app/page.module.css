@@ -1,6 +1,9 @@
 .main {
   width: 100%;
 }
+.container_full {
+  width: 100%;
+}
 .hero {
   width: 100%;
   height: 100vh;
@@ -8,8 +11,11 @@
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
+  border-bottom-left-radius: 100px;  /* Arredonda canto inferior esquerdo */
+  border-bottom-right-radius: 100px; /* Arredonda canto inferior direito */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
-.banner {  
+.banner {
   display: flex;
   text-align: center;
   justify-content: center;
@@ -23,19 +29,9 @@
   height: auto;
 }
 .banner {
-  opacity: 0;
-  animation: fadeIn 2s ease forwards;
+  transform: translateY(-200px);
+  animation: bounceIn 1.5s ease forwards;
 }
-
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
-
 /*SEÇÃO DE SABORES*/
 .sabores {
   width: 100%;
@@ -55,16 +51,6 @@
   transform: translateX(-100%);
   animation: slideInLeft 1.5s ease forwards;
 }
-
-@keyframes slideInLeft {
-  from {
-    transform: translateX(-100%);
-  }
-  to {
-    transform: translateX(0);
-  }
-}
-
 .sabores_banner img {
   width: 95%;
   height: auto;
@@ -72,7 +58,6 @@
   border-radius: 10px;
   margin: 20px 5px 20px 5px;
 }
-
 .sabores_container {
   display: flex;
   flex-direction: column;
@@ -104,8 +89,284 @@
   animation: zoomIn 1.2s ease forwards;
 }
 
-@keyframes zoomIn {
-  from { transform: scale(0.5); opacity: 0; }
-  to { transform: scale(1); opacity: 1; }
+/*SESSÃO TEMPORADAS*/
+.sobres_temporada {
+  width: 100%;
+  margin: 50px auto;
+  text-align:center;
+  color:#702442;
+  font-size: 32px;
+  text-shadow: 3px 5px 2px #fecec6;
+}
+.botao{
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #0fbf6d;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+  margin-top: 15px;
+  animation: pulse 1s infinite;
+}
+.botao:hover {
+  background-color: #e67e22;
 }
 
+.card_container {
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  margin: 50px auto;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  padding: 20px;
+  width: 350px;
+  height: auto; /* Altura fixa */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  overflow: hidden;
+
+}
+
+.card img {
+  margin: 0 auto;
+  width: 250px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 100%;
+  margin-bottom: 15px;
+}
+
+.card h2 {
+  font-size: 18px;
+  color: #d35400;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14px;
+  padding: 0 10px;
+  color: #555;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 4; /* Limita a 4 linhas */
+  -webkit-box-orient: vertical;   
+  text-align: center;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.25);
+}
+
+
+
+/*SESSÃO DE LANCHES*/
+
+.banner_lanches{
+  width: 100%;  
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation:zoomIn;
+}
+
+.lanches_content {
+  display: flex;  
+  flex-wrap: wrap;
+  width: 1200px;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  border-radius: 12px;
+  background-color: #f9f9f9;
+  padding: 20px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+.lanches_text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.lanches_text h3 {
+  font-size: 36px;
+  color: #d35400;
+  margin-bottom: 20px;
+}
+
+.lanches_text p {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.btn {
+  background-color: #0fbf6d;
+  color: #fff;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+  animation: pulse 1s infinite;
+}
+
+.btn:hover {
+  background-color: #e67e22;
+}
+
+
+.lanche_image {
+  animation: mudarbg 10s infinite;
+  width:600px;
+  height:500px;
+  object-fit: contain;
+  background-image:url('/Hamburguer.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  border-radius:20px;
+  box-shadow: 0 10px 12px 8px rgba(0,0,0,0.1);
+}
+
+/*ANIMAÇÕES GERAIS*/
+
+@keyframes bounceIn {
+  0% {
+    transform: translateY(-200px);
+    opacity: 0;
+  }
+  60% {
+    transform: translateY(30px);
+    opacity: 1;
+  }
+  80% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+@keyframes mudarbg {
+
+    40% {
+        background-image: url('/Hamburguer_artesanal001.png');
+    }
+
+    80% {
+        background-image: url('/Hamburguer_artesanal002.png');
+    }
+
+    100% {
+        background-image: url('/Hamburguer.png');
+    }
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(211, 84, 0, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(211, 84, 0, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(211, 84, 0, 0);
+  }
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .hero {
+    height: 50vh; /* Reduz altura em telas menores */
+  }
+  .banner {
+    width: 60%; /* Ajusta largura */
+    padding: 50px 20px; /* Reduz padding */
+  }
+  .banner img {
+    width: 80%; /* Aumenta imagem em telas menores */
+  }
+  .sabores {
+    flex-direction: column; /* Empilha elementos verticalmente */
+  }
+  .sabores_banner {
+    width: 100%; /* Largura total */
+    order: 2; /* Coloca banner abaixo do texto em mobile */
+  }
+  .sabores_banner img {
+    width: 90%; /* Ajusta imagem */
+  }
+  .sabores_container {
+    width: 100%; /* Largura total */
+    padding: 20px; /* Reduz padding */
+    order: 1; /* Coloca texto acima */
+  }
+  .sabores_container h2 {
+    font-size: 28px; /* Reduz fonte */
+  }
+  .sabores_container span {
+    font-size: 16px; /* Reduz fonte */
+  }
+  .sabores_container p {
+    width: 90%; /* Ajusta largura do texto */
+    font-size: 14px; /* Reduz fonte */
+  }
+}
+
+@media (max-width: 480px) {
+  .banner {
+    padding: 30px 10px; /* Padding ainda menor */
+  }
+  .banner img {
+    width: 100%; /* Imagem cheia */
+  }
+  .sabores_banner img {
+    width: 95%; /* Ajusta imagem */
+  }
+  .sabores_container h2 {
+    font-size: 24px; /* Fonte menor */
+  }
+  .sabores_container span {
+    font-size: 14px; /* Fonte menor */
+  }
+  .sabores_container p {
+    font-size: 12px; /* Fonte menor */
+  }
+}

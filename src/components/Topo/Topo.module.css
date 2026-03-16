@@ -1,11 +1,10 @@
-.topo {
-  
+.topo {  
   width: 100%;
   display:flex;
-  justify-content: space-around;
+  justify-content: space-evenly;
   align-items: center;
-  background-color: #76363d;
-  padding: 0 20px;
+  background-color: #fa7367;
+  padding: 0 10px;
  
 }
 .logo {
@@ -19,16 +18,20 @@
   align-items: center;
 }
 .nav_itens{
-  display: flex;
-  gap: 40px;
-  justify-content: space-around;
-  align-items: center;
+  display: flex;  
+  gap: 40px; 
 }
 .link {
   text-decoration: none;
   color: #fff; 
 }
 .link:hover {
-  color: #c38349; 
+  color: #604829; 
+  text-decoration: underline;
+  transition: color 0.3s ease;
+  text-decoration-color: #f55545; /* Define a cor da linha */
+  text-decoration-thickness: 2px;/* Define a grossura da linha */
+  text-underline-offset: 5px; /* Opcional: afasta a linha do texto */
+  
 }
 
